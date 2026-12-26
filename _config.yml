@@ -18,4 +18,3 @@ exclude:
   - scripts/
   - lychee.toml
   - .markdownlint-cli2.jsonc
-  - CITATION.cff
