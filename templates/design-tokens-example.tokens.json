@@ -1,0 +1,27 @@
+{
+  "$description": "Example in the format of the W3C Design Tokens Community Group (2025.10). Placeholder values, not a real brand.",
+  "farbe": {
+    "$type": "color",
+    "text": {
+      "hell": { "$value": { "colorSpace": "srgb", "components": [0.067, 0.067, 0.067], "hex": "#111111" } },
+      "dunkel": { "$value": { "colorSpace": "srgb", "components": [0.957, 0.957, 0.957], "hex": "#F4F4F4" } }
+    },
+    "flaeche": {
+      "hell": { "$value": { "colorSpace": "srgb", "components": [1, 1, 1], "hex": "#FFFFFF" } },
+      "dunkel": { "$value": { "colorSpace": "srgb", "components": [0.043, 0.043, 0.043], "hex": "#0B0B0B" } }
+    },
+    "akzent": { "$value": { "colorSpace": "srgb", "components": [0.0, 0.361, 0.722], "hex": "#005CB8" } }
+  },
+  "abstand": {
+    "$type": "dimension",
+    "s": { "$value": { "value": 8, "unit": "px" } },
+    "m": { "$value": { "value": 16, "unit": "px" } },
+    "l": { "$value": { "value": 32, "unit": "px" } }
+  },
+  "schrift": {
+    "familie": {
+      "$type": "fontFamily",
+      "text": { "$value": ["Noto Sans", "sans-serif"] }
+    }
+  }
+}

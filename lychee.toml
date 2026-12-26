@@ -1,11 +1,17 @@
-# Link-Prüfung für die Dokumentation
 max_retries = 3
 timeout = 30
 accept = [200, 203, 206, 429]
+include_fragments = false
 exclude = [
-  # Seiten des eigenen Repos, die erst nach dem Zusammenführen bzw. nur angemeldet erreichbar sind
   "^https://github\\.com/Onecreativebeardedman/CI-CD-BRANDING-DEV/(issues|discussions|security)",
-  # Antwortet GitHub-Runnern nicht (Zeitüberschreitung bei allen Seiten, Lauf vom 26.12.2026);
-  # die Seiten wurden am 26.12.2026 einzeln mit HTTP 200 abgerufen. Bei Änderungen manuell prüfen.
+  # Eigene GitHub-Pages-Seite: existiert erst nach dem ersten Merge / own Pages site, exists only after the first merge
+  "^https://onecreativebeardedman\\.github\\.io/CI-CD-BRANDING-DEV",
+  # Antwortet GitHub-Runnern nicht (Zeitüberschreitung im CI-Lauf vom 26.12.2026); Seiten am 26.12.2026 mit HTTP 200 abgerufen
   "^https://www\\.gesetze-im-internet\\.de/",
+  # Fedlex: JavaScript-Seite, im CI-Lauf vom 26.12.2026 Zeitüberschreitungen; Seiten am 26.12.2026 im Browser gelesen
+  "^https://www\\.fedlex\\.admin\\.ch/",
+  # Bot-Schutz (HTTP 403 für automatische Abrufe am 26.12.2026)
+  "^https://www\\.euipo\\.europa\\.eu/",
+  "^https://www\\.iso\\.org/",
+  "^https://www\\.uspto\\.gov/",
 ]

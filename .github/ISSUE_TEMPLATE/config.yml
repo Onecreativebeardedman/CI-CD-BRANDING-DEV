@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Fragen und Ideen
+  - name: "Questions and ideas / Fragen und Ideen"
     url: https://github.com/Onecreativebeardedman/CI-CD-BRANDING-DEV/discussions
-    about: Allgemeine Fragen bitte in den Discussions stellen.
-  - name: Sicherheitsproblem melden
+    about: "Please ask general questions in Discussions. / Allgemeine Fragen bitte in den Discussions stellen."
+  - name: "Report a security problem / Sicherheitsproblem melden"
     url: https://github.com/Onecreativebeardedman/CI-CD-BRANDING-DEV/security/advisories/new
-    about: Vertraulich über Private vulnerability reporting.
+    about: "Confidential via private vulnerability reporting. / Vertraulich über Private vulnerability reporting."

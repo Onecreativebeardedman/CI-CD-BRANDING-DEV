@@ -1,0 +1,21 @@
+# GitHub Pages (kostenlos, aus dem Zweig main). Rendert die Markdown-Dateien als Website.
+title: CI-CD-BRANDING-DEV
+description: "Corporate Identity / Corporate Design (branding) by business size – English and German / Englisch und Deutsch"
+theme: jekyll-theme-primer
+markdown: CommonMarkGhPages
+commonmark:
+  options: ["SMART", "FOOTNOTES"]
+  extensions: ["strikethrough", "autolink", "table", "tagfilter"]
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+  - jekyll-titles-from-headings
+  - jekyll-readme-index
+relative_links:
+  enabled: true
+  collections: false
+exclude:
+  - scripts/
+  - lychee.toml
+  - .markdownlint-cli2.jsonc
+  - CITATION.cff

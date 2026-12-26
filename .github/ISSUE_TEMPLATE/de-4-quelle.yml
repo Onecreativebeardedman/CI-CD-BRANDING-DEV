@@ -1,0 +1,42 @@
+name: "DE: Quelle melden"
+description: "Eine bessere oder fehlende öffentliche Quelle zu einer Aussage."
+title: "[Quelle] "
+labels: ["needs-source", "lang:de"]
+body:
+  - type: input
+    id: aussage
+    attributes:
+      label: "Aussage oder ID"
+      placeholder: "z. B. X-21 oder der Satz"
+    validations:
+      required: true
+  - type: input
+    id: quelle
+    attributes:
+      label: "Quelle (Titel und URL)"
+    validations:
+      required: true
+  - type: input
+    id: datum
+    attributes:
+      label: "Abgerufen am"
+      placeholder: "TT.MM.JJJJ"
+    validations:
+      required: true
+  - type: textarea
+    id: inhalt
+    attributes:
+      label: "Was sagt die Quelle? (in eigenen Worten, keine langen Zitate)"
+    validations:
+      required: true
+  - type: checkboxes
+    id: regeln
+    attributes:
+      label: "Bestätigung"
+      options:
+        - label: "Die Quelle ist öffentlich und zitierbar."
+          required: true
+        - label: "Ich habe in eigenen Worten geschrieben (keine langen Zitate)."
+          required: true
+        - label: "Keine Zugangsdaten oder persönlichen Daten."
+          required: true

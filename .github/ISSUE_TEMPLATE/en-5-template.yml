@@ -1,0 +1,46 @@
+name: "EN: Contribute a template"
+description: "A template in an open format (MD, CSV, JSON, SVG)."
+title: "[Template] "
+labels: ["enhancement", "lang:en"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: "Name of the template"
+    validations:
+      required: true
+  - type: dropdown
+    id: format
+    attributes:
+      label: "Format"
+      options:
+        - "Markdown"
+        - "CSV"
+        - "JSON"
+        - "SVG"
+    validations:
+      required: true
+  - type: textarea
+    id: zweck
+    attributes:
+      label: "Purpose and level"
+    validations:
+      required: true
+  - type: input
+    id: lizenz
+    attributes:
+      label: "Licence of the template"
+      placeholder: "CC BY 4.0 or MIT"
+    validations:
+      required: true
+  - type: checkboxes
+    id: regeln
+    attributes:
+      label: "Confirmation"
+      options:
+        - label: "The source is public and citable."
+          required: true
+        - label: "I wrote in my own words (no long quotes)."
+          required: true
+        - label: "No credentials or personal data."
+          required: true

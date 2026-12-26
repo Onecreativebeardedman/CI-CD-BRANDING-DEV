@@ -1,0 +1,39 @@
+name: "EN: Translation"
+description: "A file is missing in one language, or a machine translation needs review."
+title: "[Translation] "
+labels: ["needs-translation", "lang:en"]
+body:
+  - type: input
+    id: datei
+    attributes:
+      label: "File"
+      placeholder: "docs/en/06-recht/laender/UK/README.md"
+    validations:
+      required: true
+  - type: dropdown
+    id: art
+    attributes:
+      label: "What is needed?"
+      options:
+        - "Missing counterpart"
+        - "Review machine translation"
+        - "Wrong term"
+    validations:
+      required: true
+  - type: textarea
+    id: hinweis
+    attributes:
+      label: "Details"
+    validations:
+      required: false
+  - type: checkboxes
+    id: regeln
+    attributes:
+      label: "Confirmation"
+      options:
+        - label: "The source is public and citable."
+          required: true
+        - label: "I wrote in my own words (no long quotes)."
+          required: true
+        - label: "No credentials or personal data."
+          required: true
