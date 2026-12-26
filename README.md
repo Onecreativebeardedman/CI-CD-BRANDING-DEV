@@ -5,7 +5,7 @@
 **Stand:** 26.12.2026 · Sprache: Deutsch (Schweizer Rechtschreibung)
 
 > **Abgrenzung:** «CI/CD» bedeutet hier **Corporate Identity / Corporate Design**, nicht Continuous Integration / Continuous Deployment.
-
+>
 > **Keine Rechtsberatung.** Alle Angaben ohne Gewähr; Stand und Prüfstatus jeder Aussage beachten.
 
 ## Zweck

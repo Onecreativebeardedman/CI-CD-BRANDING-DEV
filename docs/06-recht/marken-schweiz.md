@@ -50,7 +50,7 @@ Quelle: Markenschutzgesetz (MSchG) Art. 12, Fedlex (Stand 1.7.2025), URL nicht �
 | Bekleidung (Merchandise) | Kl. 25, optional | Agentenbericht |
 | Hörbücher, Hörbuch, Audiobücher, Hörspiele, Lesung, Lesungen, Logodesign | keine Treffer für genau diese Schreibweisen | offen |
 
-Quelle: IGE-Datenbank Waren und Dienstleistungen, https://wdl.ipi.ch (IGE und WIPO, Suchsprache DE) | Abgerufen: vor 26.12.2026, Datum unbekannt | Status: verifiziert (für die markierten Zeilen)
+Quelle: IGE-Datenbank Waren und Dienstleistungen, <https://wdl.ipi.ch> (IGE und WIPO, Suchsprache DE) | Abgerufen: vor 26.12.2026, Datum unbekannt | Status: verifiziert (für die markierten Zeilen)
 
 Offen:
 

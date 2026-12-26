@@ -19,8 +19,8 @@ Die Branding-Stufen (Enterprise, KMU, Einzelunternehmen, Hobbyfirma, Non-Profit)
 | Namensschutz (allgemein) | Wer im Gebrauch seines Namens beeinträchtigt wird, kann auf Unterlassung, bei Verschulden auf Schadenersatz klagen. Gilt auch für Namen, die nicht im Handelsregister stehen. | ZGB Art. 29 |
 | Online-Pflichtangaben | Im elektronischen Geschäftsverkehr klare und vollständige Angaben zu Identität und Kontaktadresse inkl. E-Mail. | UWG Art. 3 Abs. 1 lit. s |
 
-Quelle: Obligationenrecht (OR, SR 220), Art. 944, 954a, 955, 956, Fedlex, https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de (Stand am 1. Oktober 2026) | Abgerufen: 26.12.2026 | Status: verifiziert\
-Quelle: Zivilgesetzbuch (ZGB, SR 210), Art. 29, Fedlex, https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de (Stand am 1. Juli 2026) | Abgerufen: 26.12.2026 | Status: verifiziert\
+Quelle: Obligationenrecht (OR, SR 220), Art. 944, 954a, 955, 956, Fedlex, <https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de> (Stand am 1. Oktober 2026) | Abgerufen: 26.12.2026 | Status: verifiziert\
+Quelle: Zivilgesetzbuch (ZGB, SR 210), Art. 29, Fedlex, <https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de> (Stand am 1. Juli 2026) | Abgerufen: 26.12.2026 | Status: verifiziert\
 Quelle: UWG Art. 3 Abs. 1 lit. s, Fedlex (Stand 1.1.2025), URL nicht überliefert | Abgerufen: vor 26.12.2026, Datum unbekannt | Status: verifiziert (laut Recherchestand)
 
 ## Vergleichstabelle

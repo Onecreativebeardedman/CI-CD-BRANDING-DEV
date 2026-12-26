@@ -9,26 +9,26 @@
 ## Entstehung und Eintrag
 
 - Die Gesellschaft erlangt die Persönlichkeit durch die Eintragung ins Handelsregister.\
-  Quelle: Obligationenrecht (OR, SR 220), Fedlex, https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de (Stand am 1. Oktober 2026), Art. 779 | Abgerufen: 26.12.2026 | Status: verifiziert
+  Quelle: Obligationenrecht (OR, SR 220), Fedlex, <https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de> (Stand am 1. Oktober 2026), Art. 779 | Abgerufen: 26.12.2026 | Status: verifiziert
 
 ## Firmenname
 
 - Firma frei wählbar unter Wahrung der allgemeinen Grundsätze; die Rechtsform muss in der Firma stehen.\
-  Quelle: Obligationenrecht (OR, SR 220), Fedlex, https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de (Stand am 1. Oktober 2026), Art. 950 | Abgerufen: 26.12.2026 | Status: verifiziert
+  Quelle: Obligationenrecht (OR, SR 220), Fedlex, <https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de> (Stand am 1. Oktober 2026), Art. 950 | Abgerufen: 26.12.2026 | Status: verifiziert
 - Zulässige Abkürzung: «GmbH» (Französisch «Sàrl», Italienisch «Sagl», Rätoromanisch «Scrl»).\
-  Quelle: Handelsregisterverordnung (HRegV, SR 221.411), Fedlex, https://www.fedlex.admin.ch/eli/cc/2007/686/de (Stand am 1. Oktober 2026), Art. 116a und Anhang 2 | Abgerufen: 26.12.2026 | Status: verifiziert
+  Quelle: Handelsregisterverordnung (HRegV, SR 221.411), Fedlex, <https://www.fedlex.admin.ch/eli/cc/2007/686/de> (Stand am 1. Oktober 2026), Art. 116a und Anhang 2 | Abgerufen: 26.12.2026 | Status: verifiziert
 - Das KMU-Portal nennt den Zusatz «GmbH» als zwingend.\
-  Quelle: KMU-Portal des SECO, «Anmeldung eines Unternehmens im Handelsregister», https://www.kmu.admin.ch/de/anmeldung-eines-unternehmens-im-handelsregister | Abgerufen: 26.12.2026 | Status: Agentenbericht
+  Quelle: KMU-Portal des SECO, «Anmeldung eines Unternehmens im Handelsregister», <https://www.kmu.admin.ch/de/anmeldung-eines-unternehmens-im-handelsregister> | Abgerufen: 26.12.2026 | Status: Agentenbericht
 
 ## Namensschutz
 
 - Deutliche Unterscheidung von allen in der Schweiz eingetragenen Firmen von Handelsgesellschaften und Genossenschaften; ausschliesslicher Gebrauch der eingetragenen Firma.\
-  Quelle: Obligationenrecht (OR, SR 220), Fedlex, https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de (Stand am 1. Oktober 2026), Art. 951 und 956 | Abgerufen: 26.12.2026 | Status: verifiziert
+  Quelle: Obligationenrecht (OR, SR 220), Fedlex, <https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de> (Stand am 1. Oktober 2026), Art. 951 und 956 | Abgerufen: 26.12.2026 | Status: verifiziert
 
 ## Pflichtangaben
 
 - Eingetragene Firma unverändert auf Korrespondenz, Bestellscheinen, Rechnungen, Bekanntmachungen; Logo und Kurzname zusätzlich erlaubt.\
-  Quelle: Obligationenrecht (OR, SR 220), Fedlex, https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de (Stand am 1. Oktober 2026), Art. 954a | Abgerufen: 26.12.2026 | Status: verifiziert
+  Quelle: Obligationenrecht (OR, SR 220), Fedlex, <https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de> (Stand am 1. Oktober 2026), Art. 954a | Abgerufen: 26.12.2026 | Status: verifiziert
 - Online zusätzlich UWG Art. 3 Abs. 1 lit. s (siehe [Recht](../README.md)).
 
 ## Auswirkung auf Branding (Einschätzung)

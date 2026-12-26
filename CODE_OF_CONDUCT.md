@@ -1,7 +1,7 @@
 # Verhaltenskodex
 
 Dieses Projekt übernimmt den **Contributor Covenant, Version 2.1**, in der offiziellen deutschen Fassung:
-https://www.contributor-covenant.org/de/version/2/1/code_of_conduct/
+<https://www.contributor-covenant.org/de/version/2/1/code_of_conduct/>
 
 Er gilt für Issues, Pull Requests, Discussions und alle anderen Bereiche dieses Repos.
 
@@ -17,4 +17,4 @@ Die Verantwortlichen setzen die Richtlinien zur Durchsetzung des Contributor Cov
 
 ## Namensnennung
 
-Contributor Covenant, Version 2.1, https://www.contributor-covenant.org/version/2/1/code_of_conduct/ (Lizenz CC BY 4.0).
+Contributor Covenant, Version 2.1, <https://www.contributor-covenant.org/version/2/1/code_of_conduct/> (Lizenz CC BY 4.0).
