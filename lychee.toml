@@ -13,4 +13,7 @@ exclude = [
   "^https://www\\.euipo\\.europa\\.eu/",
   "^https://www\\.iso\\.org/",
   "^https://www\\.uspto\\.gov/",
+  # Antwortet automatischen Abrufen mit HTTP 202 ohne Inhalt (CI-Lauf vom 26.12.2026); Seiten am 26.12.2026 von einem Agenten gelesen
+  "^https://www\\.legislation\\.gov\\.uk/",
+  "^https://eur-lex\\.europa\\.eu/",
 ]
