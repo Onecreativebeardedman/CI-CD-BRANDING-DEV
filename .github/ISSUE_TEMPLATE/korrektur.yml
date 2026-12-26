@@ -1,0 +1,44 @@
+name: Korrektur
+description: Eine Angabe ist falsch oder veraltet.
+title: "[Korrektur] "
+labels: ["korrektur"]
+body:
+  - type: input
+    id: datei
+    attributes:
+      label: Datei und Abschnitt
+      placeholder: docs/06-recht/marken-schweiz.md, Gebühren
+    validations:
+      required: true
+  - type: textarea
+    id: falsch
+    attributes:
+      label: Was steht dort?
+    validations:
+      required: true
+  - type: textarea
+    id: richtig
+    attributes:
+      label: Was ist richtig?
+    validations:
+      required: true
+  - type: input
+    id: quelle
+    attributes:
+      label: Quelle (Titel und URL)
+    validations:
+      required: true
+  - type: input
+    id: datum
+    attributes:
+      label: Abgerufen am
+      placeholder: TT.MM.JJJJ
+    validations:
+      required: true
+  - type: checkboxes
+    id: regeln
+    attributes:
+      label: Bestätigung
+      options:
+        - label: Die Quelle ist öffentlich und zitierbar.
+          required: true

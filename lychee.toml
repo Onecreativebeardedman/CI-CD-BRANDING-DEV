@@ -1,0 +1,11 @@
+# Link-Prüfung für die Dokumentation
+max_retries = 3
+timeout = 30
+accept = [200, 203, 206, 429]
+exclude = [
+  # Seiten des eigenen Repos, die erst nach dem Zusammenführen bzw. nur angemeldet erreichbar sind
+  "^https://github\\.com/Onecreativebeardedman/CI-CD-BRANDING-DEV/(issues|discussions|security)",
+  # Antwortet GitHub-Runnern nicht (Zeitüberschreitung bei allen Seiten, Lauf vom 26.12.2026);
+  # die Seiten wurden am 26.12.2026 einzeln mit HTTP 200 abgerufen. Bei Änderungen manuell prüfen.
+  "^https://www\\.gesetze-im-internet\\.de/",
+]

@@ -1,0 +1,34 @@
+name: Ergänzung
+description: Ein Thema, eine Stufe oder eine Vorlage fehlt.
+title: "[Ergänzung] "
+labels: ["ergaenzung"]
+body:
+  - type: dropdown
+    id: bereich
+    attributes:
+      label: Bereich
+      options:
+        - Enterprise
+        - KMU / GmbH / AG
+        - Einzelunternehmen
+        - Hobbyfirma
+        - Verein / Stiftung / Non-Profit
+        - Recht / Rechtsformen
+        - Lizenzen
+        - Handles / Plattformen
+        - Barrierefreiheit
+        - KI und Marke
+        - Vorlagen
+    validations:
+      required: true
+  - type: textarea
+    id: inhalt
+    attributes:
+      label: Was soll ergänzt werden?
+    validations:
+      required: true
+  - type: textarea
+    id: quellen
+    attributes:
+      label: Quellen (Titel, URL, Abrufdatum)
+      description: Ohne Quelle wird die Aussage mit Status «offen» oder «nicht geprüft» aufgenommen.
