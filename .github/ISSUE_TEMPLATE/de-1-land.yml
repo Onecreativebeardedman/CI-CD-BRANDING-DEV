@@ -1,0 +1,56 @@
+name: "DE: Land ergänzen"
+description: "Ein Länder-Modul anlegen oder ergänzen (Markenrecht, Rechtsformen, Barrierefreiheit, Werberecht, Datenschutz, Domains)."
+title: "[Land] "
+labels: ["help wanted", "needs-source", "lang:de"]
+body:
+  - type: input
+    id: land
+    attributes:
+      label: "Land (ISO-Code)"
+      placeholder: "z. B. NL"
+    validations:
+      required: true
+  - type: dropdown
+    id: abschnitt
+    attributes:
+      label: "Abschnitt"
+      options:
+        - "Markenrecht"
+        - "Rechtsformen und Pflichtangaben"
+        - "Barrierefreiheit"
+        - "Werberecht und Greenwashing"
+        - "Datenschutz-Bezug zum Auftritt"
+        - "Namens- und Domainregeln"
+    validations:
+      required: true
+  - type: textarea
+    id: inhalt
+    attributes:
+      label: "Vorgeschlagener Inhalt (in eigenen Worten)"
+    validations:
+      required: true
+  - type: input
+    id: quelle
+    attributes:
+      label: "Primärquelle (Titel und URL)"
+      placeholder: "Gesetz, Behörde oder Register"
+    validations:
+      required: true
+  - type: input
+    id: datum
+    attributes:
+      label: "Abgerufen am"
+      placeholder: "TT.MM.JJJJ"
+    validations:
+      required: true
+  - type: checkboxes
+    id: regeln
+    attributes:
+      label: "Bestätigung"
+      options:
+        - label: "Die Quelle ist öffentlich und zitierbar."
+          required: true
+        - label: "Ich habe in eigenen Worten geschrieben (keine langen Zitate)."
+          required: true
+        - label: "Keine Zugangsdaten oder persönlichen Daten."
+          required: true

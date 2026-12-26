@@ -1,8 +1,10 @@
+> **Sprache:** Deutsch · **Andere Sprache:** [English](../templates/brand-guidelines-skeleton.md) · **Quellsprache:** Deutsch · **Übersetzungsstatus:** Original · **Datum:** 2026-12-26
+
 # Markenhandbuch: <Markenname>
 
 Version: 0.1 · Stand: <Datum> · Verantwortlich: <Rolle>
 
-> Kapitel, die für deine Stufe entfallen, löschen. Siehe [Entscheidungshilfe](../docs/00-uebersicht.md).
+> Kapitel, die für deine Stufe entfallen, löschen. Siehe [Entscheidungshilfe](../docs/de/00-uebersicht.md).
 
 ## 1. Markenkern
 

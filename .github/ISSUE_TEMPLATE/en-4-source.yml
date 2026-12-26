@@ -1,0 +1,42 @@
+name: "EN: Report a source"
+description: "A better or missing public source for a statement."
+title: "[Source] "
+labels: ["needs-source", "lang:en"]
+body:
+  - type: input
+    id: aussage
+    attributes:
+      label: "Statement or ID"
+      placeholder: "e.g. X-21 or the sentence"
+    validations:
+      required: true
+  - type: input
+    id: quelle
+    attributes:
+      label: "Source (title and URL)"
+    validations:
+      required: true
+  - type: input
+    id: datum
+    attributes:
+      label: "Retrieved on"
+      placeholder: "DD.MM.YYYY"
+    validations:
+      required: true
+  - type: textarea
+    id: inhalt
+    attributes:
+      label: "What does the source say? (in your own words, no long quotes)"
+    validations:
+      required: true
+  - type: checkboxes
+    id: regeln
+    attributes:
+      label: "Confirmation"
+      options:
+        - label: "The source is public and citable."
+          required: true
+        - label: "I wrote in my own words (no long quotes)."
+          required: true
+        - label: "No credentials or personal data."
+          required: true

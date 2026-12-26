@@ -1,20 +1,22 @@
-# Verhaltenskodex
+# Code of conduct
 
-Dieses Projekt übernimmt den **Contributor Covenant, Version 2.1**, in der offiziellen deutschen Fassung:
-<https://www.contributor-covenant.org/de/version/2/1/code_of_conduct/>
+**English** · [Deutsch](CODE_OF_CONDUCT.de.md)
 
-Er gilt für Issues, Pull Requests, Discussions und alle anderen Bereiche dieses Repos.
+This project adopts the **Contributor Covenant, version 2.1**:
+<https://www.contributor-covenant.org/version/2/1/code_of_conduct/>
 
-## Kontakt für Meldungen
+It applies to issues, pull requests, discussions and all other spaces of this repository.
 
-Verstösse bitte melden an: **ENTWURF – öffentliche Kontaktadresse noch nicht freigegeben**
+## Contact for reports
 
-Alle Meldungen werden vertraulich behandelt.
+Please report violations to: **DRAFT – public contact address not yet approved**
 
-## Durchsetzung
+All reports are handled confidentially.
 
-Die Verantwortlichen setzen die Richtlinien zur Durchsetzung des Contributor Covenant 2.1 um (Korrektur, Verwarnung, befristeter Ausschluss, dauerhafter Ausschluss).
+## Enforcement
 
-## Namensnennung
+The maintainers apply the enforcement guidelines of the Contributor Covenant 2.1 (correction, warning, temporary ban, permanent ban).
 
-Contributor Covenant, Version 2.1, <https://www.contributor-covenant.org/version/2/1/code_of_conduct/> (Lizenz CC BY 4.0).
+## Attribution
+
+Contributor Covenant, version 2.1, <https://www.contributor-covenant.org/version/2/1/code_of_conduct/> (licence CC BY 4.0).

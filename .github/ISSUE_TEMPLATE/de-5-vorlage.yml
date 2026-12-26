@@ -1,0 +1,46 @@
+name: "DE: Vorlage beisteuern"
+description: "Eine Vorlage in einem offenen Format (MD, CSV, JSON, SVG)."
+title: "[Vorlage] "
+labels: ["enhancement", "lang:de"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: "Name der Vorlage"
+    validations:
+      required: true
+  - type: dropdown
+    id: format
+    attributes:
+      label: "Format"
+      options:
+        - "Markdown"
+        - "CSV"
+        - "JSON"
+        - "SVG"
+    validations:
+      required: true
+  - type: textarea
+    id: zweck
+    attributes:
+      label: "Zweck und Stufe"
+    validations:
+      required: true
+  - type: input
+    id: lizenz
+    attributes:
+      label: "Lizenz der Vorlage"
+      placeholder: "CC BY 4.0 oder MIT"
+    validations:
+      required: true
+  - type: checkboxes
+    id: regeln
+    attributes:
+      label: "Bestätigung"
+      options:
+        - label: "Die Quelle ist öffentlich und zitierbar."
+          required: true
+        - label: "Ich habe in eigenen Worten geschrieben (keine langen Zitate)."
+          required: true
+        - label: "Keine Zugangsdaten oder persönlichen Daten."
+          required: true

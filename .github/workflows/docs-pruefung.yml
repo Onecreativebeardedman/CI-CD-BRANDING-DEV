@@ -1,4 +1,4 @@
-name: Dokumentation prüfen
+name: Dokumentation prüfen / Check docs
 
 on:
   pull_request:
@@ -10,6 +10,18 @@ permissions:
   contents: read
 
 jobs:
+  sprachen:
+    name: Sprachpaare und Kopfzeilen / Language pairs and headers
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - name: docs/de und docs/en paarweise prüfen
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -I scripts/kopfzeilen.py check
+          python3 -I scripts/kopfzeilen.py stand --check
+
   markdown:
     name: Markdown
     runs-on: ubuntu-latest

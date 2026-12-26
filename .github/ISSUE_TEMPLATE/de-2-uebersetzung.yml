@@ -1,0 +1,39 @@
+name: "DE: Übersetzung"
+description: "Eine Datei fehlt in einer Sprache oder eine maschinelle Übersetzung braucht Prüfung."
+title: "[Übersetzung] "
+labels: ["needs-translation", "lang:de"]
+body:
+  - type: input
+    id: datei
+    attributes:
+      label: "Datei"
+      placeholder: "docs/de/06-recht/laender/UK/README.md"
+    validations:
+      required: true
+  - type: dropdown
+    id: art
+    attributes:
+      label: "Was wird gebraucht?"
+      options:
+        - "Gegenstück fehlt"
+        - "Maschinelle Übersetzung prüfen"
+        - "Falscher Begriff"
+    validations:
+      required: true
+  - type: textarea
+    id: hinweis
+    attributes:
+      label: "Details"
+    validations:
+      required: false
+  - type: checkboxes
+    id: regeln
+    attributes:
+      label: "Bestätigung"
+      options:
+        - label: "Die Quelle ist öffentlich und zitierbar."
+          required: true
+        - label: "Ich habe in eigenen Worten geschrieben (keine langen Zitate)."
+          required: true
+        - label: "Keine Zugangsdaten oder persönlichen Daten."
+          required: true
