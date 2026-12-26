@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Wenn du diese Sammlung verwendest, zitiere sie bitte so."
+title: "CI-CD-BRANDING-DEV: Corporate Identity und Corporate Design nach Unternehmensstufe"
+type: dataset
+authors:
+  - name: "OCBM – OneCreativeBeardedMan"
+version: 0.1.0
+date-released: 2026-12-26
+license: CC-BY-4.0
+repository-code: "https://github.com/Onecreativebeardedman/CI-CD-BRANDING-DEV"
+url: "https://onecreativebeardedman.com"
+keywords:
+  - branding
+  - corporate identity
+  - corporate design
+  - brand guidelines
+  - design tokens
+  - schweiz

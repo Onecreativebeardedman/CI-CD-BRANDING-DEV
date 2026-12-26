@@ -1,0 +1,8 @@
+# Link-Prüfung für die Dokumentation
+max_retries = 3
+timeout = 30
+accept = [200, 203, 206, 429]
+# Seiten, die automatisierte Abrufe ablehnen oder Anmeldung brauchen
+exclude = [
+  "^https://github\\.com/Onecreativebeardedman/CI-CD-BRANDING-DEV/(issues|discussions|security)",
+]
