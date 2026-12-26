@@ -2,7 +2,7 @@
 
 [English](CONTRIBUTING.md) · **Deutsch**
 
-Danke, dass du beitragen willst. Jede Person ist willkommen. Eine Schritt-für-Schritt-Anleitung ohne Git-Erfahrung steht im [README](README.md#dein-erster-pull-request-schritt-für-schritt-ohne-git-erfahrung).
+Danke, dass du beitragen willst. Jede Person ist willkommen. Eine Schritt-für-Schritt-Anleitung ohne Git-Erfahrung steht im [README](README.md#mitmachen).
 
 ## Ablauf
 
