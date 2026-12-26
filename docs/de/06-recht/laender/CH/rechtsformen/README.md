@@ -29,7 +29,6 @@ Quelle: UWG Art. 3 Abs. 1 lit. s, Fedlex (Stand 1.1.2025), URL nicht überliefer
 
 Legende: ✔ = ja, ✘ = nein, ◐ = unter Bedingungen. Details und Belege in der jeweiligen Datei.
 
-
 | Rechtsform | Firmenname | Namensschutz | Handelsregister | Pflichtangaben (Dokumente, online) | Marke und Domain | Auswirkung auf Branding |
 |---|---|---|---|---|---|---|
 | [Einzelunternehmen](einzelunternehmen.md) | Familienname zwingend, Zusätze erlaubt, kein Zusatz, der eine Gesellschaft andeutet | Eingetragene Firma nur **am selben Ort** exklusiv (OR 946), sonst UWG | ◐ Pflicht ab CHF 100 000 Umsatz im letzten Geschäftsjahr (Ausnahmen: freie Berufe, Landwirte ohne kaufmännisches Gewerbe), sonst freiwillig | Eingetragene Firma unverändert (OR 954a); online Identität und Kontakt inkl. E-Mail (UWG) | Marke separat anmelden; Fantasiename nur als Zusatz oder als Marke | Markenname und rechtlicher Name fallen oft auseinander: Logo zeigt die Marke, Rechnung den Familiennamen |

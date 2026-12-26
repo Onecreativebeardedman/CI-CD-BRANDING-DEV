@@ -1,7 +1,6 @@
 max_retries = 3
 timeout = 30
 accept = [200, 203, 206, 429]
-include_fragments = false
 exclude = [
   "^https://github\\.com/Onecreativebeardedman/CI-CD-BRANDING-DEV/(issues|discussions|security)",
   # Eigene GitHub-Pages-Seite: existiert erst nach dem ersten Merge / own Pages site, exists only after the first merge

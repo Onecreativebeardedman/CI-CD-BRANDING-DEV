@@ -29,7 +29,6 @@ Source: UWG (Federal Act against Unfair Competition) Art. 3 Abs. 1 lit. s, Fedle
 
 Key: ✔ = yes, ✘ = no, ◐ = subject to conditions. Details and evidence in the respective file.
 
-
 | Legal form | Business name (Firma) | Name protection | Commercial register | Mandatory information (documents, online) | Trade mark and domain | Effect on branding |
 |---|---|---|---|---|---|---|
 | [Einzelunternehmen (sole proprietorship)](einzelunternehmen.md) | Family name compulsory, additions allowed, no addition suggesting a company or partnership | Registered business name exclusive only **at the same place** (OR 946), otherwise UWG | ◐ Compulsory from CHF 100 000 turnover in the last financial year (exceptions: liberal professions, farmers without a commercially run business), otherwise voluntary | Registered business name unaltered (OR 954a); online identity and contact incl. e-mail (UWG) | Register trade mark separately; invented name only as an addition or as a trade mark | Brand name and legal name often diverge: the logo shows the brand, the invoice the family name |
