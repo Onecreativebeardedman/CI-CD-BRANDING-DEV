@@ -2,6 +2,12 @@
 
 Format angelehnt an «Keep a Changelog»; Versionen nach SemVer. / Based on “Keep a Changelog”; SemVer.
 
+## [Unveröffentlicht / Unreleased]
+
+### Geändert / Changed
+
+- Projekt heisst neu «OCBM.WORK-BRANDING», vorher «CI-CD-BRANDING-DEV». GitHub leitet alte Repo-Adressen weiter; die Projektseite hat eine neue Adresse / Project renamed from “CI-CD-BRANDING-DEV”; GitHub redirects old repository links, the project website has a new address
+
 ## [0.2.0] – 2026-12-26
 
 ### Hinzugefügt / Added

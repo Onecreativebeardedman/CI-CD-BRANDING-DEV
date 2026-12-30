@@ -13,7 +13,7 @@ Danke, dass du beitragen willst. Jede Person ist willkommen. Eine Schritt-für-S
 5. **Pull Request** gegen `main` öffnen und die Vorlage ausfüllen.
 6. Die automatischen Prüfungen (Markdown, Links, Sprachpaare, Kopfzeilen) müssen grün sein. Eine verantwortliche Person prüft und übernimmt.
 
-Kleine Hinweise ohne Pull Request: ein [Issue](https://github.com/Onecreativebeardedman/CI-CD-BRANDING-DEV/issues/new/choose) eröffnen. Fragen: [Discussions](https://github.com/Onecreativebeardedman/CI-CD-BRANDING-DEV/discussions).
+Kleine Hinweise ohne Pull Request: ein [Issue](https://github.com/Onecreativebeardedman/OCBM.WORK-BRANDING/issues/new/choose) eröffnen. Fragen: [Discussions](https://github.com/Onecreativebeardedman/OCBM.WORK-BRANDING/discussions).
 
 ## Regeln für Inhalte
 
