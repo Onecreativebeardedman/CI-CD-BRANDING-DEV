@@ -2,7 +2,7 @@
 
 **English** · [Deutsch](#deutsch)
 
-There are no dates, because this is a spare-time project, and the order may change. Is something missing? [Write to me](https://github.com/Onecreativebeardedman/CI-CD-BRANDING-DEV/issues).
+There are no dates, because this is a spare-time project, and the order may change. Is something missing? [Write to me](https://github.com/Onecreativebeardedman/OCBM.WORK-BRANDING/issues).
 
 ## Available now: version 0.2.0
 
@@ -27,7 +27,7 @@ There are no dates, because this is a spare-time project, and the order may chan
 
 ## Deutsch
 
-Termine gibt es keine, denn das hier ist ein Freizeitprojekt, und die Reihenfolge kann sich ändern. Fehlt etwas? [Schreib mir](https://github.com/Onecreativebeardedman/CI-CD-BRANDING-DEV/issues).
+Termine gibt es keine, denn das hier ist ein Freizeitprojekt, und die Reihenfolge kann sich ändern. Fehlt etwas? [Schreib mir](https://github.com/Onecreativebeardedman/OCBM.WORK-BRANDING/issues).
 
 ### Jetzt verfügbar: Version 0.2.0
 
