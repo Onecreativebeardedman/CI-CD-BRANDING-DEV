@@ -8,6 +8,17 @@
 >
 > **Not legal advice.** No warranty; always check the date and the verification status of each statement.
 
+## Team
+
+- **OneCreativeBeardedMan:** idea, direction, design
+- **Barto:** research, texts and checks. Barto is an AI assistant (Claude by Anthropic), not a person
+
+## Why this exists
+
+Hi, nice to have you here! Good branding knowledge is scattered: a bit in expensive manuals, a bit in legal texts, a bit in forums. And most of it is written for large companies.
+
+This collection brings it together, free of charge and sorted by business size. A hobby business needs something different from a corporation. Every statement shows where it comes from and whether someone has checked it.
+
 ## Contribute
 
 **This project lives on contributions. Please add, correct and translate things yourself. Is your country, legal form or language missing? Open an issue or send a pull request with your addition. Every statement needs a public source with a date. This is not legal advice.**
@@ -79,6 +90,17 @@ Every file exists in English and German with the same name: `docs/en/…` and `d
 
 Full table per file: [docs/uebersetzungsstand.md](docs/uebersetzungsstand.md).
 
+## What comes next
+
+Next up are the open checks in the legal part and a human review of the English texts. See the [to-do list](ROADMAP.md).
+
+## About me
+
+I am the person behind OneCreativeBeardedMan, from the canton of Zug in Switzerland. I write books, make music and design. Under OCBM.WORK I develop tools that help with practical, everyday tasks. This project is one of them.
+
+- Software and tools: [ocbm.work](https://ocbm.work)
+- Books, music and design: [onecreativebeardedman.com](https://onecreativebeardedman.com)
+
 ## Licence
 
 - **Texts** (all `.md` files): Creative Commons Attribution 4.0 International (CC BY 4.0), see [LICENSE](LICENSE).
@@ -101,6 +123,17 @@ An open project by **OCBM – OneCreativeBeardedMan** · [onecreativebeardedman.
 > **Abgrenzung:** «CI/CD» bedeutet hier **Corporate Identity / Corporate Design**, nicht Continuous Integration / Continuous Deployment.
 >
 > **Keine Rechtsberatung.** Alle Angaben ohne Gewähr; Stand und Prüfstatus jeder Aussage beachten.
+
+### Das Team
+
+- **OneCreativeBeardedMan:** Idee, Richtung, Gestaltung
+- **Barto:** Recherche, Texte und Prüfung. Barto ist ein KI-Assistent (Claude von Anthropic), kein Mensch
+
+### Warum es das gibt
+
+Hallo, schön, dass du da bist! Gutes Wissen über Markenauftritte ist verstreut: etwas in teuren Handbüchern, etwas in Gesetzestexten, etwas in Foren. Und das meiste ist für grosse Firmen geschrieben.
+
+Diese Sammlung bringt es zusammen, kostenlos und nach Unternehmensgrösse geordnet. Eine Hobbyfirma braucht etwas anderes als ein Konzern. Bei jeder Aussage steht, woher sie kommt und ob sie geprüft ist.
 
 ### Mitmachen
 
@@ -172,6 +205,17 @@ Jede Datei gibt es auf Englisch und Deutsch mit gleichem Namen: `docs/en/…` un
 | English | `docs/en/`, `templates/` | maschinell übersetzt, ungeprüft |
 
 Volle Tabelle je Datei: [docs/uebersetzungsstand.md](docs/uebersetzungsstand.md).
+
+### Wie es weitergeht
+
+Als Nächstes kommen die offenen Prüfungen im Rechtsteil und die Durchsicht der englischen Texte durch einen Menschen. Siehe [To-do-Liste](ROADMAP.md#deutsch).
+
+### Über mich
+
+Ich bin der Mensch hinter OneCreativeBeardedMan, aus dem Kanton Zug in der Schweiz. Ich schreibe Bücher, mache Musik und gestalte. Unter OCBM.WORK entwickle ich Werkzeuge, die bei praktischen Aufgaben im Alltag helfen. Dieses Projekt ist eines davon.
+
+- Software und Werkzeuge: [ocbm.work](https://ocbm.work)
+- Bücher, Musik und Design: [onecreativebeardedman.com](https://onecreativebeardedman.com)
 
 ### Lizenz
 
