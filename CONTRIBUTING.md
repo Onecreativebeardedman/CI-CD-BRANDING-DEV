@@ -13,7 +13,7 @@ Thank you for wanting to contribute. Everyone is welcome. A step-by-step guide f
 5. Open a **pull request** against `main` and fill in the template.
 6. The automatic checks (Markdown, links, language pairs, headers) must pass. A maintainer reviews and merges.
 
-Small hints without a pull request: open an [issue](https://github.com/Onecreativebeardedman/CI-CD-BRANDING-DEV/issues/new/choose). Questions: [Discussions](https://github.com/Onecreativebeardedman/CI-CD-BRANDING-DEV/discussions).
+Small hints without a pull request: open an [issue](https://github.com/Onecreativebeardedman/OCBM.WORK-BRANDING/issues/new/choose). Questions: [Discussions](https://github.com/Onecreativebeardedman/OCBM.WORK-BRANDING/discussions).
 
 ## Rules for content
 

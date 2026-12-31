@@ -1,6 +1,6 @@
-# CI-CD-BRANDING-DEV
+# OCBM.WORK-BRANDING
 
-**English** · [Deutsch](#deutsch) · Website: <https://onecreativebeardedman.github.io/CI-CD-BRANDING-DEV/>
+**English** · [Deutsch](#deutsch) · Website: <https://onecreativebeardedman.github.io/OCBM.WORK-BRANDING/>
 
 **An open collection on corporate identity and corporate design (branding), organised by business size.**
 
@@ -45,7 +45,7 @@ GitHub’s own guides: [Contributing to a project](https://docs.github.com/en/ge
 | d | **Open items** in the verification table | [Sources and verification](docs/en/11-quellen-und-verifikation/README.md) |
 | e | **Templates** in open formats (MD, CSV, JSON, SVG) | [templates/](templates/README.md) |
 
-[Issues](https://github.com/Onecreativebeardedman/CI-CD-BRANDING-DEV/issues/new/choose) · [Discussions](https://github.com/Onecreativebeardedman/CI-CD-BRANDING-DEV/discussions) · [CONTRIBUTING](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Security](SECURITY.md) · [Licence](#licence)
+[Issues](https://github.com/Onecreativebeardedman/OCBM.WORK-BRANDING/issues/new/choose) · [Discussions](https://github.com/Onecreativebeardedman/OCBM.WORK-BRANDING/discussions) · [CONTRIBUTING](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Security](SECURITY.md) · [Licence](#licence)
 
 ## Start here
 
@@ -106,7 +106,7 @@ I am the person behind OneCreativeBeardedMan, from the canton of Zug in Switzerl
 - **Texts** (all `.md` files): Creative Commons Attribution 4.0 International (CC BY 4.0), see [LICENSE](LICENSE).
 - **Code and data files** (`.github/workflows/`, `scripts/`, `*.json`, `*.toml`, `*.jsonc`, `*.yml`, `*.csv`): MIT, see [LICENSE-CODE](LICENSE-CODE).
 
-Attribution: “CI-CD-BRANDING-DEV, OCBM – OneCreativeBeardedMan, CC BY 4.0”.
+Attribution: “OCBM.WORK-BRANDING, OCBM – OneCreativeBeardedMan, CC BY 4.0”.
 
 ## Publisher
 
@@ -116,7 +116,7 @@ An open project by **OCBM – OneCreativeBeardedMan** · [onecreativebeardedman.
 
 ## Deutsch
 
-[English](#ci-cd-branding-dev) · **Deutsch** · Website: <https://onecreativebeardedman.github.io/CI-CD-BRANDING-DEV/>
+[English](#ocbmwork-branding) · **Deutsch** · Website: <https://onecreativebeardedman.github.io/OCBM.WORK-BRANDING/>
 
 **Offene Sammlung zu Corporate Identity und Corporate Design (Branding), gegliedert nach Unternehmensstufe.**
 
@@ -161,7 +161,7 @@ Anleitungen von GitHub: [Zu einem Projekt beitragen](https://docs.github.com/de/
 | d | **Offene Punkte** der Verifikationstabelle | [Quellen und Verifikation](docs/de/11-quellen-und-verifikation/README.md) |
 | e | **Vorlagen** in offenen Formaten (MD, CSV, JSON, SVG) | [vorlagen/](vorlagen/README.md) |
 
-[Issues](https://github.com/Onecreativebeardedman/CI-CD-BRANDING-DEV/issues/new/choose) · [Discussions](https://github.com/Onecreativebeardedman/CI-CD-BRANDING-DEV/discussions) · [CONTRIBUTING.de.md](CONTRIBUTING.de.md) · [Verhaltenskodex](CODE_OF_CONDUCT.de.md) · [Sicherheit](SECURITY.de.md) · [Lizenz](#lizenz)
+[Issues](https://github.com/Onecreativebeardedman/OCBM.WORK-BRANDING/issues/new/choose) · [Discussions](https://github.com/Onecreativebeardedman/OCBM.WORK-BRANDING/discussions) · [CONTRIBUTING.de.md](CONTRIBUTING.de.md) · [Verhaltenskodex](CODE_OF_CONDUCT.de.md) · [Sicherheit](SECURITY.de.md) · [Lizenz](#lizenz)
 
 ### Einstieg
 
@@ -222,7 +222,7 @@ Ich bin der Mensch hinter OneCreativeBeardedMan, aus dem Kanton Zug in der Schwe
 - **Texte** (alle `.md`-Dateien): Creative Commons Namensnennung 4.0 International (CC BY 4.0), siehe [LICENSE](LICENSE).
 - **Code und Datendateien** (`.github/workflows/`, `scripts/`, `*.json`, `*.toml`, `*.jsonc`, `*.yml`, `*.csv`): MIT, siehe [LICENSE-CODE](LICENSE-CODE).
 
-Namensnennung: «CI-CD-BRANDING-DEV, OCBM – OneCreativeBeardedMan, CC BY 4.0».
+Namensnennung: «OCBM.WORK-BRANDING, OCBM – OneCreativeBeardedMan, CC BY 4.0».
 
 ### Herausgeber
 
